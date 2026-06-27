@@ -1,0 +1,56 @@
+:root {
+  /* Color Palette - Indigo Theme */
+  --clr-primary: #4f46e5;
+  --clr-primary-hover: #4338ca;
+  --clr-primary-light: #e0e7ff;
+  --clr-secondary: #10b981;
+  --clr-warning: #f59e0b;
+  --clr-success: #22c55e;
+  --clr-error: #ef4444;
+  
+  /* Background and Surface colors */
+  --clr-bg-100: #ffffff;
+  --clr-bg-200: #f8fafc;
+  
+  /* Neutrals */
+  --clr-neutral-50: #f8fafc;
+  --clr-neutral-100: #f1f5f9;
+  --clr-neutral-200: #e2e8f0;
+  --clr-neutral-300: #cbd5e1;
+  --clr-neutral-400: #94a3b8;
+  --clr-neutral-500: #64748b;
+  --clr-neutral-600: #475569;
+  --clr-neutral-700: #334155;
+  --clr-neutral-800: #1e293b;
+  --clr-neutral-900: #0f172a;
+
+  /* Font mapping variables for index.css */
+  --primary: var(--clr-primary);
+  --primary-hover: var(--clr-primary-hover);
+  --secondary: var(--clr-secondary);
+  --bg: var(--clr-bg-200);
+  --surface: var(--clr-bg-100);
+  --surface-2: var(--clr-neutral-100);
+  --border: var(--clr-neutral-200);
+  --text: var(--clr-neutral-900);
+  --muted: var(--clr-neutral-500);
+  --danger: var(--clr-error);
+  --success: var(--clr-success);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 2.5rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius: var(--radius-md);
+
+  /* Breakpoints */
+  --bp-md: 768px;
+}

@@ -1,0 +1,138 @@
+/* Layout.css – styling for the main app layout (sidebar, header, main area) */
+
+@import '../theme.css';
+
+/* Core layout wrapper */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--clr-bg-200);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: var(--clr-neutral-100);
+  border-right: 1px solid var(--clr-neutral-300);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-lg) 0;
+}
+
+.sidebar-brand {
+  padding: 0 var(--space-lg);
+  margin-bottom: var(--space-xxl);
+}
+.sidebar-logo {
+  font-weight: 600;
+  font-size: 1.125rem; /* 18px */
+  color: var(--clr-primary);
+}
+.sidebar-tagline {
+  font-size: 0.75rem;
+  color: var(--clr-neutral-500);
+  margin-top: 0.25rem;
+}
+
+.sidebar-nav {
+  flex: 1;
+}
+
+.sidebar-link {
+  display: block;
+  padding: var(--space-sm) var(--space-lg);
+  color: var(--clr-neutral-600);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  font-weight: 400;
+}
+.sidebar-link.active {
+  color: var(--clr-primary);
+  border-left-color: var(--clr-primary);
+  font-weight: 600;
+  background-color: var(--clr-primary-light);
+}
+
+.sidebar-footer {
+  padding: var(--space-lg);
+  border-top: 1px solid var(--clr-neutral-300);
+}
+.user-info {
+  margin-bottom: var(--space-sm);
+  font-size: 0.875rem;
+  color: var(--clr-neutral-800);
+}
+.user-username {
+  font-weight: 500;
+}
+.user-role {
+  color: var(--clr-neutral-500);
+  margin-left: 0.25rem;
+}
+
+/* Main content area */
+.main-content {
+  flex: 1;
+  padding: var(--space-xxl);
+  overflow: auto;
+}
+
+/* Button variants – reuse existing .btn but with design‑system tokens */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: var(--space-sm) var(--space-md);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--clr-primary);
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: var(--clr-primary-hover);
+}
+
+.btn-secondary {
+  background-color: var(--clr-neutral-200);
+  color: var(--clr-neutral-800);
+}
+.btn-secondary:hover {
+  background-color: var(--clr-neutral-300);
+}
+
+.btn-sm {
+  font-size: 0.75rem;
+  padding: 0.35rem var(--space-sm);
+}
+
+/* Utility classes for spacing – used throughout the new components */
+.mt-sm { margin-top: var(--space-sm); }
+.mt-md { margin-top: var(--space-md); }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+
+/* Responsive breakpoints – simple mobile collapse */
+@media (max-width: var(--bp-md)) {
+  .sidebar {
+    position: fixed;
+    inset-inline-start: 0;
+    inset-block-start: 0;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 20;
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  .layout {
+    padding-inline-start: 0;
+  }
+}
